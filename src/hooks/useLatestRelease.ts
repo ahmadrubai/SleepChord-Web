@@ -13,7 +13,7 @@ export interface ReleaseInfo {
 const RELEASES_PAGE = 'https://github.com/ahmadrubai/SleepChord/releases'
 
 const FALLBACK_RELEASE: ReleaseInfo = {
-  version: 'v2.0.1',
+  version: 'v2.0.2',
   downloadUrl: RELEASES_PAGE,
   releaseUrl: RELEASES_PAGE,
   publishedAt: null,

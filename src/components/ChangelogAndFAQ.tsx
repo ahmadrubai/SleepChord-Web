@@ -4,9 +4,22 @@ import { Plus, Minus } from 'lucide-react'
 
 const changelog = [
   {
-    version: 'v2.0.1',
+    version: 'v2.0.2',
     date: 'Nov 2026',
     badge: 'Latest',
+    items: [
+      'Improved CPU, RAM, and GPU resource management',
+      'Reduced unnecessary background rendering',
+      'Optimized Live Lyrics processing for lower system impact',
+      'New collapsible Lyrics Source menu',
+      'Removed the unavailable Made for You section',
+      'Improved artwork caching and network request handling',
+    ],
+  },
+  {
+    version: 'v2.0.1',
+    date: 'Nov 2026',
+    badge: null,
     items: [
       'Fixed lyrics sync offset on slow connections',
       'Improved sleep timer accuracy',
