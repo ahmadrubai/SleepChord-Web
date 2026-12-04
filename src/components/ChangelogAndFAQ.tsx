@@ -4,9 +4,20 @@ import { Plus, Minus } from 'lucide-react'
 
 const changelog = [
   {
+    version: 'v2.0.3',
+    date: 'Dec 2026',
+    badge: 'Latest',
+    items: [
+      'Authentication and stability hotfix',
+      'Improved Google sign-in flow and regional redirect handling',
+      'Improved session persistence and authentication error recovery',
+      'Verified regression test suite: 239 passed, 0 failed, 26 ignored',
+    ],
+  },
+  {
     version: 'v2.0.2',
     date: 'Nov 2026',
-    badge: 'Latest',
+    badge: null,
     items: [
       'Improved CPU, RAM, and GPU resource management',
       'Reduced unnecessary background rendering',

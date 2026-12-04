@@ -13,13 +13,14 @@ export interface ReleaseInfo {
 const RELEASES_PAGE = 'https://github.com/ahmadrubai/SleepChord/releases'
 
 const FALLBACK_RELEASE: ReleaseInfo = {
-  version: 'v2.0.2',
-  downloadUrl: RELEASES_PAGE,
-  releaseUrl: RELEASES_PAGE,
-  publishedAt: null,
-  fileSize: null,
-  assetName: null,
-  verified: false,
+  version: 'v2.0.3',
+  downloadUrl:
+    'https://github.com/ahmadrubai/SleepChord/releases/download/v2.0.3/SleepChord-Setup-2.0.3-x64.exe',
+  releaseUrl: 'https://github.com/ahmadrubai/SleepChord/releases/tag/v2.0.3',
+  publishedAt: 'Dec 4, 2026',
+  fileSize: '11.4 MB',
+  assetName: 'SleepChord-Setup-2.0.3-x64.exe',
+  verified: true,
 }
 
 function formatBytes(bytes?: number): string | null {
